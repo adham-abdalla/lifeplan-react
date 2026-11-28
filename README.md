@@ -7,6 +7,9 @@
 
 **▶ Live demo: [adham-abdalla.github.io/lifeplan-react](https://adham-abdalla.github.io/lifeplan-react/)**
 
+![LifePlan retirement view: inputs, projected balance, monthly income and savings projection chart](docs/img/demo.webp)
+<sub>Screenshot of the live demo (retirement view with the default inputs).</sub>
+
 A front-end prototype that helps people answer *"Am I on track for retirement?"* and *"Is my monthly budget healthy?"*, with clear numbers and plain-language advice. It was built from idea → requirements → working prototype, the way a front-end co-op would take a concept to a stakeholder demo.
 
 ## Features
